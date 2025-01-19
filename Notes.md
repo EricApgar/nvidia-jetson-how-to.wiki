@@ -1,3 +1,5 @@
+# Setup
+
 Setting up the SD Card:
 [Nvidia Jetson Developer Kit User Guide](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit)
 
@@ -16,7 +18,7 @@ Example:
 /usr/bin/unzip -p ~/Downloads/jetson-nano-jp641-sd-card-image.zip | sudo /bin/dd of=/dev/sda bs=1M status=progress
 ```
 
-
+# Other
 Getting Audio Device working.
 
 ```
