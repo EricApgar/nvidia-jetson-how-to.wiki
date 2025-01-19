@@ -9,6 +9,10 @@ Setting up the SD Card:
 3. Flash the card Image to your SD Card.
 ```
 /usr/bin/unzip -p <location of downloaded sd card image> | sudo /bin/dd of=<location of sd card> bs=1M status=progress
+```
+
+Example:
+```
 /usr/bin/unzip -p ~/Downloads/jetson-nano-jp641-sd-card-image.zip | sudo /bin/dd of=/dev/sda bs=1M status=progress
 ```
 
