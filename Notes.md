@@ -15,7 +15,7 @@ Setting up the SD Card:
 
 Example:
 ```
-/usr/bin/unzip -p ~/Downloads/jetson-nano-jp641-sd-card-image.zip | sudo /bin/dd of=/dev/sda bs=1M status=progress
+/usr/bin/unzip -p ~/Downloads/jetson-nano-jp461-sd-card-image.zip | sudo /bin/dd of=/dev/sda bs=1M status=progress
 ```
 
 # Other
